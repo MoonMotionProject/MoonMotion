@@ -2,17 +2,17 @@
 
 > Tested to work with Unity v.2018.1.0f2.
 
-![Moon Motion](http://moonmotionproject.com/images/Logo-for-Git-Hub.png)
+![Moon Motion](https://moonmotion.hunterbobeck.com/images/Logo-for-Git-Hub.png)
 
 #### Free and open source toolkit for VR locomotion
 
-http://moonmotionproject.com/
+https://moonmotion.hunterbobeck.com/
 
 Tackles both the VR boilerplate and VR locomotion problems.
 
 ## Movement in Virtual Reality
 
-The Moon Motion toolkit provides Unity developers with everything they need to hit the ground running. Drop a ready-to-use VR Player into your scene, equipped with any of the [Moon Motion locomotions](http://moonmotionproject.com/Locomotions.html). Take advantage of key player features such as [object interactivity](http://moonmotionproject.com/SteamVR-Interaction-System.html), [camera smoothing](http://moonmotionproject.com/Smooth-Monitor-Camera-Override.html), and [dynamic player colliders](http://moonmotionproject.com/Dynamic-Player-Colliders.html).
+The Moon Motion toolkit provides Unity developers with everything they need to hit the ground running. Drop a ready-to-use VR Player into your scene, equipped with any of the [Moon Motion locomotions](https://moonmotion.hunterbobeck.com/Locomotions.html). Take advantage of key player features such as [object interactivity](https://moonmotion.hunterbobeck.com/SteamVR-Interaction-System.html), [camera smoothing](https://moonmotion.hunterbobeck.com/Smooth-Monitor-Camera-Override.html), and [dynamic player colliders](https://moonmotion.hunterbobeck.com/Dynamic-Player-Colliders.html).
 
 ## Built on SteamVR
 
@@ -25,23 +25,23 @@ Now's the perfect time to get started. VR is a blue ocean, and by using this too
 ## Quick Links
 
 * [Demo](https://hunter-bobeck.itch.io/the-moon-motion-zone)
-* [Website](http://moonmotionproject.com)
-* [Starting Guide](http://moonmotionproject.com/Starting.html)
-* [Documentation](http://moonmotionproject.com/Documentation.html)
+* [Website](https://moonmotion.hunterbobeck.com)
+* [Starting Guide](https://moonmotion.hunterbobeck.com/Starting.html)
+* [Documentation](https://moonmotion.hunterbobeck.com/Documentation.html)
 * [Join the Discord](https://discord.gg/4FW7hfr)
 * [Licensing](Licensing.md)
 * [Patreon](https://www.patreon.com/moonmotionproject)
 
 ## Compatibility
 
-Check to make sure you have installed the [latest verified compatible Unity version](http://moonmotionproject.com/#Unity-compatibility-statement). You can download the closest version available through the [Unity Hub](https://unity3d.com/get-unity/download).
+Check to make sure you have installed the [latest verified compatible Unity version](https://moonmotion.hunterbobeck.com/#Unity-compatibility-statement). You can download the closest version available through the [Unity Hub](https://unity3d.com/get-unity/download).
 
 So far, Moon Motion is confirmed to work with the [Vive](http://vive.com) as well as [Window Mixed Reality for SteamVR](https://store.steampowered.com/app/719950/Windows_Mixed_Reality_for_SteamVR/). [Oculus](https://www.oculus.com/) testing wanted!
 
 ## What's in the repo?
 
 * the Moon Motion project template:
-  * the Moon Motion Toolkit plugin (including all [locomotions](http://moonmotionproject.com/Locomotions.html), [prefabs](http://moonmotionproject.com/Prefabs.html), [utilities](http://moonmotionproject.com/Utilities.html), [example scenes](http://moonmotionproject.com/Scenes.html), [subplugins](/Assets/Plugins/Moon%20Motion%20Toolkit/Plugins), etc.)
+  * the Moon Motion Toolkit plugin (including all [locomotions](https://moonmotion.hunterbobeck.com/Locomotions.html), [prefabs](https://moonmotion.hunterbobeck.com/Prefabs.html), [utilities](https://moonmotion.hunterbobeck.com/Utilities.html), [example scenes](https://moonmotion.hunterbobeck.com/Scenes.html), [subplugins](/Assets/Plugins/Moon%20Motion%20Toolkit/Plugins), etc.)
   * an empty scene to start with
   * preconfigured project settings for Moon Motion physics layers and VR projects in general
 
